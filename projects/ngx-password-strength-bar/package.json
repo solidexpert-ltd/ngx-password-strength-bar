@@ -1,7 +1,7 @@
 {
   "name": "@solidexpert/ngx-password-strength-bar",
   "version": "22.0.0",
-  "description": "Angular password strength bar. Maintained by solidexpert-ltd. Originally https://github.com/yutamago/ngx-password-strength-bar.",
+  "description": "Angular 22 visual password strength meter component with customizable colors and scoring labels.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/solidexpert-ltd/ngx-password-strength-bar.git"
@@ -11,7 +11,7 @@
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-password-strength-bar/issues"
   },
-  "homepage": "https://github.com/solidexpert-ltd/ngx-password-strength-bar#readme",
+  "homepage": "https://docs.solid.expert/library/ngx-password-strength-bar",
   "peerDependencies": {
     "@angular/common": "^22.0.0",
     "@angular/core": "^22.0.0"

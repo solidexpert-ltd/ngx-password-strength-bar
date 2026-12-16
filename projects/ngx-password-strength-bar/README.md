@@ -1,5 +1,11 @@
 # @solidexpert/ngx-password-strength-bar
 
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-password-strength-bar?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-password-strength-bar) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-password-strength-bar) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-password-strength-bar](https://docs.solid.expert/library/ngx-password-strength-bar) · **npm:** [`@solidexpert/ngx-password-strength-bar`](https://www.npmjs.com/package/@solidexpert/ngx-password-strength-bar) · **GitHub:** [solidexpert-ltd/ngx-password-strength-bar](https://github.com/solidexpert-ltd/ngx-password-strength-bar) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 Maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd).
 Originally [yutamago/ngx-password-strength-bar](https://github.com/yutamago/ngx-password-strength-bar).
 
